@@ -1,5 +1,7 @@
 # Nero VLA：从数据、SFT 到后训练与 Real2Sim 的复现记录
 
+[![Offline tests](https://github.com/luckistt99/nero-vla-reproduction/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/luckistt99/nero-vla-reproduction/actions/workflows/tests.yml)
+
 记录 Nero 七轴机械臂双视角精细操作项目的实现过程：示教数据、π0.5 SFT、普通/RTC 推理、RECAP 后训练、AWR 排查，以及双相机标定和 3DGS + MuJoCo 探索。配套提供可安装的离线诊断工具、部分流程源码、配置摘要和已有实验记录。
 
 本仓库由 Nero 七轴机械臂项目中的工具整理而来。重点是让“离线误差降低、真机表现却变差”这类问题能够被分解、复查和讨论。
@@ -89,7 +91,7 @@ tests/               合成回归测试
 examples/            无硬件样例
 docs/                方法、案例、验证边界与来源
 reports/             已有聚合指标及预览摘要
-.github/workflows/   CI 配置，远端执行状态尚未产生
+.github/workflows/   Windows/Linux 多版本测试与视频/SfM 扩展测试
 configs/            实验参数摘要与复现资源清单；不是训练器原生配置
 reference/sft/      历史数据准备与 SFT 源码参考；需原项目依赖
 tests_extended/     需要额外视频/SfM 依赖的测试

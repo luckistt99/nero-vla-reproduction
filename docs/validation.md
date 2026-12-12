@@ -6,7 +6,7 @@
 
 Windows，Python 3.13.7，独立虚拟环境；NumPy 2.5.5、SciPy 1.18.1、opencv-python-headless 4.14.0.94、PyAV 19.0.2、PyCOLMAP 4.2.1、pytest 9.2.0、Ruff 0.17.7。本稿源码经过本地安装，不依赖原工程目录的 `sys.path` 注入。
 
-这是已测组合，不表示 `pyproject.toml` 允许的所有版本均已验证。Linux 和 Python 3.11 尚未本地验证；CI 文件仅提供未来执行配置，没有绿色徽章或远端通过记录。
+这是已测组合，不表示 `pyproject.toml` 允许的所有版本均已验证。GitHub Actions 已验证 Windows/Linux × Python 3.11/3.13 的四个核心组合，以及 Ubuntu/Python 3.13 的视频/SfM 扩展测试，五个作业全部通过。[首次通过记录](https://github.com/luckistt99/nero-vla-reproduction/actions/runs/48944022432) 对应提交 `4deba83816ef8b386e585d2877e42cb5c2314723`；后续状态以 README 的动态 CI 链接为准。
 
 ## 已执行
 
