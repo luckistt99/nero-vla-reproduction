@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If referencing these project notes and tools, please cite this repository. This development snapshot has no DOI or stable release."
+type: software
+title: "Nero VLA Reproduction"
+version: 0.1.0.dev0
+repository-code: "https://github.com/luckistt99/nero-vla-reproduction"
+license: MIT
+authors:
+  - family-names: "洪"
+    given-names: "乐奇"
+abstract: "Offline rollout, dataset and checkpoint diagnostics with CPU 3DGS geometry tools."

@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "kind": "documentary_parameter_summary_not_native_training_config",
+  "hardware_verified": false,
+  "task": "Pick up the cylinder and insert it fully into the matching hole, then release it.",
+  "sft_insert_120k": {
+    "source": "local historical SFT configure/train snapshots, 2026-12-08",
+    "demonstrations": 50,
+    "train_episodes": 45,
+    "eval_episodes": 5,
+    "steps": 120000,
+    "batch_size": 4,
+    "seed": 20261208,
+    "lr_peak": 0.000025,
+    "lr_end": 0.0000025,
+    "warmup_steps": 1000,
+    "save_every": 30000,
+    "prediction_horizon": 50,
+    "language_frozen": true,
+    "vision_and_projector_trainable": true,
+    "trainable_parameter_dtype": "float32",
+    "compute": "bfloat16 autocast",
+    "external_input_chw": [3, 360, 640],
+    "wrist_input_chw": [3, 300, 480],
+    "state_dim": 8,
+    "action_dim": 8
+  },
+  "cfg_v2": {
+    "source": "project handoff summary; current formal YAML not present in the local selected sources",
+    "native_config_included": false,
+    "base_checkpoint_step": 120000,
+    "sft_frames": 19923,
+    "rollout_train_frames": 21319,
+    "sft_sampling_share": 0.5,
+    "global_batch_size": 16,
+    "steps": 10000,
+    "warmup_steps": 500,
+    "lr": 0.000005,
+    "trainable_params_reported": 430098464,
+    "freeze_entire_vlm": true,
+    "frozen_vlm_eval_mode": true
+  },
+  "awr_v1": {
+    "status": "rejected_for_real_robot_deployment",
+    "source": "local historical trainer and supplied aggregate evaluation",
+    "steps": 10000,
+    "gripper_loss_weight": 2.5,
+    "known_review_topics": ["trainable_weight_precision", "loss_scaling", "metre_vs_millimetre_filter"]
+  },
+  "awr_v2": {
+    "status": "proposed_not_validated",
+    "sft_sampling_share": 0.75,
+    "gripper_loss_weight": 1.0,
+    "lr": 0.000005,
+    "anchor_lambda_candidate": 1000,
+    "max_steps_candidate": 2500,
+    "eval_steps_candidate": [1250, 2500],
+    "note": "No successful run or performance gain is claimed."
+  }
+}

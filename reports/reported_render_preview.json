@@ -1,0 +1,42 @@
+{
+  "kind": "existing_render_preview_receipt_subset",
+  "rerendered_for_this_package": false,
+  "hardware_verified": false,
+  "dimensions_verified": false,
+  "gaussian_count": 340056,
+  "overscan_contracts": {
+    "external": {
+      "raw_wh": [
+        1280,
+        720
+      ],
+      "overscan_wh": [
+        1310,
+        745
+      ],
+      "black_border_fraction": 0.0
+    },
+    "wrist": {
+      "raw_wh": [
+        848,
+        530
+      ],
+      "overscan_wh": [
+        873,
+        552
+      ],
+      "black_border_fraction": 0.0
+    }
+  },
+  "recorded_pose_indices": [
+    0,
+    1077,
+    2154,
+    3231
+  ],
+  "render_ms_median_reported": {
+    "external": 43.64,
+    "wrist": 27.11
+  },
+  "note": "Recorded-pose visual comparison, not task-success evaluation; full scene and training assets are not distributed."
+}

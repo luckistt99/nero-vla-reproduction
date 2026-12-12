@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "kind": "reproduction_resource_manifest",
+  "end_to_end_reproducible": false,
+  "hardware_verified": false,
+  "dimensions_verified": false,
+  "assets": [
+    {"id": "offline_tools", "included": true, "path": "src/nero_vla_tools", "kind": "source"},
+    {"id": "synthetic_tests", "included": true, "path": "tests", "kind": "synthetic"},
+    {"id": "sft_reference", "included": true, "path": "reference/sft", "kind": "historical_source_not_standalone"},
+    {"id": "reported_metrics", "included": true, "path": "reports/reported_7_checkpoint_metrics.json", "kind": "reported_aggregate_not_rerun"},
+    {"id": "insert_demonstrations_50", "included": false, "reason": "private_raw_data_and_permission_not_verified"},
+    {"id": "real_rollouts_52", "included": false, "reason": "private_raw_data_and_permission_not_verified"},
+    {"id": "pi05_base_and_tokenizer", "included": false, "reason": "external_model_assets"},
+    {"id": "sft_120k_checkpoint", "included": false, "reason": "large_model_asset"},
+    {"id": "native_cfg_v2_config_and_adapter", "included": false, "reason": "latest_production_snapshot_not_in_selected_local_sources"},
+    {"id": "evaluation_frame_ids_and_noise", "included": false, "reason": "not_in_supplied_aggregate"},
+    {"id": "latest_robot_runtime", "included": false, "reason": "requires_current_site_adapter_and_hardware"},
+    {"id": "full_environment_locks", "included": false, "reason": "per_stage_historical_versions_need_export_and_verification"},
+    {"id": "real2sim_scene_and_original_video", "included": false, "reason": "large_assets_and_scene_permissions_pending"},
+    {"id": "measured_object_dimensions", "included": false, "reason": "dimensions_unverified"}
+  ]
+}

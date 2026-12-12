@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nero-vla-offline-toolkit"
+version = "0.1.0.dev0"
+description = "Offline VLA rollout, dataset and checkpoint diagnostics with CPU 3DGS geometry tools"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26,<3"]
+keywords = ["robotics", "vla", "offline-evaluation", "3dgs"]
+
+[project.urls]
+Repository = "https://github.com/luckistt99/nero-vla-reproduction"
+Issues = "https://github.com/luckistt99/nero-vla-reproduction/issues"
+
+[project.optional-dependencies]
+geometry = ["scipy>=1.11,<2", "opencv-python-headless>=4.8,<5"]
+parquet = ["pandas>=2.1,<4", "pyarrow>=14"]
+sfm = ["av>=14", "pycolmap>=3.12"]
+extended-tests = ["pytest>=8"]
+dev = ["ruff==0.17.7"]
+
+[project.scripts]
+nero-rollout-diagnose = "nero_vla_tools.diagnose_recap_rollout_gap:main"
+nero-dataset-audit = "nero_vla_tools.audit_recap_cfg_dataset:main"
+nero-checkpoint-audit = "nero_vla_tools.audit_checkpoint_integrity:main"
+nero-ply-transform = "nero_vla_tools.geometry.transform_gaussian_ply:main"
+nero-ply-check = "nero_vla_tools.geometry.ply_backend_compat:main"
+nero-scene-mask = "nero_vla_tools.geometry.generate_scene_masks:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

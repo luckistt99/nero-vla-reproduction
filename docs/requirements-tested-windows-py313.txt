@@ -1,0 +1,14 @@
+# Observed Windows / Python 3.13.7 tool-test environment.
+# Not a training or GPU reconstruction environment lock.
+numpy==2.5.5
+scipy==1.18.1
+opencv-python-headless==4.14.0.94
+av==19.0.2
+pycolmap==4.2.1
+pytest==9.2.0
+ruff==0.17.7
+colorama==0.4.6
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+pygments==2.21.0

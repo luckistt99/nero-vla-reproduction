@@ -1,0 +1,269 @@
+{
+  "status": "local_review_draft",
+  "ownership_verified": false,
+  "note": "Source paths are project-relative. Hashes establish traceability, not authorship or licensing.",
+  "files": [
+    {
+      "source_relative_path": "tools/diagnose_recap_rollout_gap.py",
+      "public_path": "src/nero_vla_tools/diagnose_recap_rollout_gap.py",
+      "source_sha256": "eca8897811ccc259becbec94020719a21c17fac8991597ebd4985da5c776514b",
+      "public_sha256": "b2a2abc61bf4db7ab7166d4a34f96c914224e459a72c52a2d4a2f8231ede92fb",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "tools/audit_recap_cfg_dataset.py",
+      "public_path": "src/nero_vla_tools/audit_recap_cfg_dataset.py",
+      "source_sha256": "28d72e8293d156448e6f75e7b3a5040a7e42b0f43812b36679975728079c5d76",
+      "public_sha256": "8485fb469b9f77d08ede870eeba6e144e1aed438a19d331bb85e35f4cf35c99a",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "tools/audit_checkpoint_integrity.py",
+      "public_path": "src/nero_vla_tools/audit_checkpoint_integrity.py",
+      "source_sha256": "e83ca199a21509d264ccf6cb515bcd93652b0a444d601325f0a620d6d691844e",
+      "public_sha256": "9ecc2524aff4452fae3f998e309893e3389d7c56dd913af96e76567c94206824",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "tools/awr_flow_weighting.py",
+      "public_path": "src/nero_vla_tools/awr_flow_weighting.py",
+      "source_sha256": "39e3d389d43c0591b3e5db46f5418b4b27bf6a5897bb7d223c0d3425a15f5eed",
+      "public_sha256": "cc34d09b04f387aa117dfef562a86e3d2dae55bb4f96c8df8a20e9bd87a88655",
+      "changes": [
+        "document action/threshold units and heuristic limitation",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "tools/test_diagnose_recap_rollout_gap.py",
+      "public_path": "tests/test_diagnose_recap_rollout_gap.py",
+      "source_sha256": "7fbc83303a98f2715a7d1c6e2f839dc7074164a2293fc425eb14117c9fc94eea",
+      "public_sha256": "38f16f055a8c0be657b0e75db35805c083ebc91815ee5776f63589585ad5eb89",
+      "changes": [
+        "package imports; remove source-directory path injection",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "tools/test_audit_recap_cfg_dataset.py",
+      "public_path": "tests/test_audit_recap_cfg_dataset.py",
+      "source_sha256": "a020723c27759a9bf4b2d336ca95f22d1c083ead90a6332cbd07d497c63d553a",
+      "public_sha256": "6fab5b1a6bbdd7bcfa687041cf80518094d556d73b4c9f9eeb4962a5b6b237f7",
+      "changes": [
+        "package imports; remove source-directory path injection",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "tools/test_audit_checkpoint_integrity.py",
+      "public_path": "tests/test_audit_checkpoint_integrity.py",
+      "source_sha256": "d024aa3862f60761695f58c11f9b40d32309ecf83f7f07d7b6ece5e643f80599",
+      "public_sha256": "8a5e86422314a106bc25914de1c2404d27906e3a5690f4abd185194040cde809",
+      "changes": [
+        "package imports; remove source-directory path injection",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "tools/test_awr_flow_weighting.py",
+      "public_path": "tests/test_awr_flow_weighting.py",
+      "source_sha256": "b50e5a9a91f759c61c0705a33d907fc4edc43b6860c4ab7513eda83efb871608",
+      "public_sha256": "a35483c7518625a228919a386b2e6a4ca565407b00efcfecf9e127390a9bd537",
+      "changes": [
+        "package imports; remove source-directory path injection",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/transform_gaussian_ply.py",
+      "public_path": "src/nero_vla_tools/geometry/transform_gaussian_ply.py",
+      "source_sha256": "fe3cd1b6adb22d73315ac2279079ec271c507ab3b1f503f7a2a3600600377427",
+      "public_sha256": "cbc9799ef34a3f38061f804651192e6f82bd5c21f7dae892a23a458b1964fb78",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/align_sfm_to_robot_base.py",
+      "public_path": "src/nero_vla_tools/geometry/align_sfm_to_robot_base.py",
+      "source_sha256": "bfeb00cc688ad8865e2d6fcdfc20411517d5fad956e5e53fea203ad6c12be8e5",
+      "public_sha256": "c15dd03dce9beeb0c73ef089be010c9928103cb2e88b051dc6e5000c4c4f9a2a",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/ply_backend_compat.py",
+      "public_path": "src/nero_vla_tools/geometry/ply_backend_compat.py",
+      "source_sha256": "b433cf48ccd3af1eeec3fb7a5e0c69dd348e0cf3cf265de7c93d5ab5ae886ca8",
+      "public_sha256": "6b069214e5bf509d4eaaf9c77cfa84b24446726a7a4142c4bc6cd8bb02ec7ca3",
+      "changes": [
+        "remove private workstation reference from optional hook message",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/generate_scene_masks.py",
+      "public_path": "src/nero_vla_tools/geometry/generate_scene_masks.py",
+      "source_sha256": "c27ffbdaf1e8c78937b8df64c556b68c81ceb206af90171b07041eda0c7ce3be",
+      "public_sha256": "55ad37c5652c9c0b1f0d7763a117adab2471e17283144bd29cf8db880e180b93",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)",
+        "Unicode-safe image file I/O in public copy"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/test_sim3_and_ply_transform.py",
+      "public_path": "tests/test_sim3_and_ply_transform.py",
+      "source_sha256": "e08d7a732bdb76c1419b1d6ca48bfa43706f2c064f079692d5cdb39640d80faf",
+      "public_sha256": "962a47399f951dd33c5ff75ba3b3b8d70dd277f8f4c364bbcc78df60e6cb80c7",
+      "changes": [
+        "package imports; remove source-directory path injection",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/test_masks_and_ply_compat.py",
+      "public_path": "tests/test_masks_and_ply_compat.py",
+      "source_sha256": "8eb78002f36babf15bc2c7ebe4ad638890b56f870c8e9a9dbb02b94fbd5ad56e",
+      "public_sha256": "306fed398c2c5597498d80ad4f3025dd65033c6b66c053751fd8817e97ed2153",
+      "changes": [
+        "package imports; remove source-directory path injection",
+        "Ruff format (line length 100, Python 3.11 target)",
+        "Unicode-safe fixture I/O; mask tests include explicit Unicode-path regression"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/ingest_phone_video.py",
+      "public_path": "src/nero_vla_tools/geometry/ingest_phone_video.py",
+      "source_sha256": "8f98c9c035886a7dd90efc30cd0c914fafde05d738fd54f0856526c75bc04501",
+      "public_sha256": "d5e7fb271b8a6a997d3efb4ce3c53270dc0c0270b5dbce7da91da8bd21435cbd",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)",
+        "Unicode-safe image file I/O in public copy"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/run_pycolmap_sfm.py",
+      "public_path": "src/nero_vla_tools/geometry/run_pycolmap_sfm.py",
+      "source_sha256": "270f88004f0ebf7b106f620611db7715a693e56569301f59e50371fcf0eba8f6",
+      "public_sha256": "47b015f897d5622f3e97ce592254f7ee896cf74699b7137c30102a0088a2638c",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/run_splatfacto_and_archive.py",
+      "public_path": "src/nero_vla_tools/geometry/run_splatfacto_and_archive.py",
+      "source_sha256": "10f6960e7b3014881306f534abd02d232cdd9e4458d4c8654c9e0b67addb2f8b",
+      "public_sha256": "1f4ffcacd50d7415dc15ccfdb28e8531f376d309325ddbcde9608a0d2a73a251",
+      "changes": [
+        "UTF-8/LF normalization only",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/test_splatfacto_and_archive.py",
+      "public_path": "tests/test_splatfacto_and_archive.py",
+      "source_sha256": "75fce5ffdd22176f4317ab0183a6cb017265b80c4a5d6e70eee8ce70cf4db1df",
+      "public_sha256": "300fd78a5e1080c2159bc9dbbdddff28341e939e180f510418e81460020f6cfd",
+      "changes": [
+        "package imports",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": "real2sim_3dgs/test_ingest_and_sfm.py",
+      "public_path": "tests_extended/test_ingest_and_sfm.py",
+      "source_sha256": "53b487569c05a9ae971d97876673e557836c00c695cb82eb4854880ecd269ec7",
+      "public_sha256": "da0a353058476d329b25d7c2e51fe52784f10d518fbd513cc20d5afd9c56f739",
+      "changes": [
+        "package imports",
+        "Ruff format (line length 100, Python 3.11 target)",
+        "Unicode-safe fixture I/O; mask tests include explicit Unicode-path regression"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": ".orca-audits/prepare_cylinder50_formal_20261208.py",
+      "public_path": "reference/sft/prepare_cylinder50_formal_20261208.py",
+      "source_sha256": "aa0e82af47d2b96b75f6d0d8eeb6a27f5602fbc624d85465c0bb76c21a987989",
+      "public_sha256": "2076334d8413d8efdb77f73cda4639ffc1c01e70f63c3bcd19ca59c65f330ec4",
+      "changes": [
+        "replace private root with required environment variables; anonymize source batch labels; reference-only warning",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": ".orca-audits/configure_cylinder50_formal_20261208.py",
+      "public_path": "reference/sft/configure_cylinder50_formal_20261208.py",
+      "source_sha256": "6d05b77cd9e8b2e623ca65ec57abbb77ee1416b60ff05ec2e51969051fd93f90",
+      "public_sha256": "eb5debf61ec817e163e5e9ae161e1e1782e863f9bc6e90271bd03e222f35b376",
+      "changes": [
+        "replace private root with required environment variables; anonymize source batch labels; reference-only warning",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    },
+    {
+      "source_relative_path": ".orca-audits/train_cylinder50_formal_20261208.py",
+      "public_path": "reference/sft/train_cylinder50_formal_20261208.py",
+      "source_sha256": "6d08fb455b21f82d95fefdec041a8c4f6ed64fec77969f2698f987bccd9f8129",
+      "public_sha256": "1a49e8575239e2c71c7b1f9e5d14db33be52c7c87be6987dc3d807926126bfdd",
+      "changes": [
+        "replace private root with required environment variables; anonymize source batch labels; reference-only warning",
+        "Ruff format (line length 100, Python 3.11 target)"
+      ],
+      "ownership_verified": false
+    }
+  ],
+  "original_source_hashes_unchanged_at_finalization": true,
+  "media": [
+    {
+      "source_relative_path": "real2sim_3dgs/preview_20261212/hybrid_external_4poses_real_vs_sim_side_by_side.jpg",
+      "public_path": "docs/assets/real_vs_render_preview.jpg",
+      "public_sha256": "1a1e40abbb6ad200615cbb997027cd7694e21351df1a88a50d49654b3cb9270d",
+      "changes": [
+        "byte-identical copy, no image editing"
+      ],
+      "visually_reviewed": true,
+      "publication_permission_verified": false,
+      "hardware_verified": false,
+      "dimensions_verified": false
+    }
+  ],
+  "publication_license": "MIT for original code/text; media and upstream materials retain separate scope"
+}

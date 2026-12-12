@@ -1,0 +1,15 @@
+model,split,arm_mae_deg,grip_mae_mm,hardware_verified
+base_120k_sft,sft_eval,0.5195,0.4523,False
+base_120k_sft,recap_val,0.7012,1.2587,False
+recap_cfg_v2_5k,sft_eval,0.4839,0.4669,False
+recap_cfg_v2_5k,recap_val,0.4419,1.5615,False
+recap_cfg_v2_10k,sft_eval,0.4776,0.4601,False
+recap_cfg_v2_10k,recap_val,0.4368,1.5955,False
+awr_step_2500,sft_eval,0.6105,0.6587,False
+awr_step_2500,recap_val,0.7157,2.2526,False
+awr_step_5000,sft_eval,0.6089,0.7087,False
+awr_step_5000,recap_val,0.6954,2.1803,False
+awr_step_7500,sft_eval,0.594,0.6884,False
+awr_step_7500,recap_val,0.686,2.0316,False
+awr_step_10000,sft_eval,0.5925,0.6998,False
+awr_step_10000,recap_val,0.6838,2.0395,False
